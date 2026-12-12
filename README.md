@@ -1,4 +1,4 @@
-# Hardware-Constrained LLM Inference Optimization
+# Qwen3 8B Inference Optimization
 
 A CUDA performance project for running **Qwen3 8B Q4_K_M on a 6 GB NVIDIA RTX 4050 Laptop GPU**. It combines a custom grouped-query attention kernel, key/value (KV) cache quantization, tuned prefill batching, and adaptive n-gram speculation in a pinned llama.cpp build.
 
